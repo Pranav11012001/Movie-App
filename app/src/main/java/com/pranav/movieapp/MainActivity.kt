@@ -139,12 +139,12 @@ fun AppScaffold(
                 )
 
                 // User Profile Section
-                Text(
-                    text = "Rahul Laddar",
-                    style = MaterialTheme.typography.headlineSmall,
-                    modifier = Modifier.padding(start = 16.dp, top = 8.dp, bottom = 8.dp),
-                    onTextLayout = {}
-                )
+//                Text(
+//                    text = "Rahul Laddar",
+//                    style = MaterialTheme.typography.headlineSmall,
+//                    modifier = Modifier.padding(start = 16.dp, top = 8.dp, bottom = 8.dp),
+//                    onTextLayout = {}
+//                )
 
                 Divider(
                     modifier = Modifier.padding(bottom = 16.dp)
